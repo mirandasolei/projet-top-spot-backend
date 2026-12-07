@@ -1,0 +1,21 @@
+meta {
+  name: Rate place - 4th rating (still CONFIRMED)
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/places/{{createdPlaceId}}/ratings
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{rater5AccessToken}}
+}
+
+body:json {
+  {
+    "score": 3
+  }
+}

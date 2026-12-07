@@ -1,0 +1,11 @@
+# dépendances
+.venv/
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+
+# environnement
+.env
+
+# photos uploadées en local (hors Docker)
+uploads/

@@ -1,0 +1,21 @@
+meta {
+  name: Rate place - 2nd rating, 3rd user (still NEW)
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/places/{{createdPlaceId}}/ratings
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{rater3AccessToken}}
+}
+
+body:json {
+  {
+    "score": 1
+  }
+}

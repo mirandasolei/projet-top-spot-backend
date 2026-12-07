@@ -1,0 +1,24 @@
+meta {
+  name: Login - rater 5
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "email": "rater5@topspot.dev",
+    "password": "rater5-demo-pwd"
+  }
+}
+
+script:post-response {
+  if (res.body.success) {
+    bru.setEnvVar("rater5AccessToken", res.body.data.accessToken);
+  }
+}

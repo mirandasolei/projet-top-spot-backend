@@ -1,0 +1,15 @@
+meta {
+  name: List places - invalid status
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{baseUrl}}/places?status=UNKNOWN
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{contributorAccessToken}}
+}
